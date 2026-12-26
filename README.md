@@ -30,46 +30,10 @@ Everything here I build, deploy and maintain myself.
 
 ## Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**WhatsApp bot**
-
-Node.js bot running on WhatsApp with **600+ commands** across sections — stickers, downloads, games, group management, protection and tools — with a tappable sections menu.
-
-</td>
-<td width="50%" valign="top">
-
-**Weather Fact**
-
-Checks whether a WhatsApp number is registered, with a small Android app alongside it.
-
-[Site](https://weather-fact.sillydev.app) · [APK](https://weather-fact.sillydev.app/apps/weather-fact-2.0.3.apk)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**Mared** <bdi>مارد</bdi>
-
-A dark-styled page for the bot's Mared feature, with the game in the browser.
-
-[Open](https://arcane.sillydev.app/mared/)
-
-</td>
-<td width="50%" valign="top">
-
-**Termux codes**
-
-A page of ready Termux commands, built for copying in one tap.
-
-[Open](https://arcane.sillydev.app/termux/)
-
-</td>
-</tr>
-</table>
+- **WhatsApp bot** — Node.js bot running on WhatsApp with 600+ commands across sections: stickers, downloads, games, group management, protection and tools, with a tappable sections menu.
+- **Weather Fact** — checks whether a WhatsApp number is registered, with a small Android app alongside it. [Site](https://weather-fact.sillydev.app) · [APK](https://weather-fact.sillydev.app/apps/weather-fact-2.0.3.apk)
+- **Mared** — a dark-styled page for the bot's Mared feature, with the game in the browser. [Open](https://arcane.sillydev.app/mared/)
+- **Termux codes** — a page of ready Termux commands, built for copying in one tap. [Open](https://arcane.sillydev.app/termux/)
 
 ---
 
