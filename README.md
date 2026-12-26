@@ -1,44 +1,76 @@
-<div align="center">
-  <img src="./banner.svg" alt="EYAD WAEL" width="100%" />
+<div align='center'>
+  <img src='./banner.svg' alt='Eyad Wael neon purple banner' width='100%' />
+  <p>
+    <img src='https://img.shields.io/badge/WHATSAPP_BOTS-9B51FF?style=flat-square&amp;logo=whatsapp&amp;logoColor=white' alt='WhatsApp bots' />
+    <img src='https://img.shields.io/badge/WEB_APPS-9B51FF?style=flat-square&amp;logo=googlechrome&amp;logoColor=white' alt='Web apps' />
+    <img src='https://img.shields.io/badge/ANDROID-9B51FF?style=flat-square&amp;logo=android&amp;logoColor=white' alt='Android' />
+    <img src='https://img.shields.io/badge/NODE.JS-9B51FF?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white' alt='Node.js' />
+  </p>
 </div>
-
-<h3 align="center">WhatsApp bots, web apps and small tools — built and kept running by me.</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
-
----
 
 ## About
 
-I write and run my own projects rather than collect them. Most of the code is JavaScript on Node.js: a WhatsApp bot that answers commands in groups and private chats, and the small services behind my sites. The Android side is Java, and the pages are plain HTML and CSS.
+I build WhatsApp bots, web tools, and Android apps. I work mostly with JavaScript and Node.js, with Java for Android and HTML and CSS for the web.
 
-Everything here I build, deploy and maintain myself.
+## Tech Stack
 
-## Stack
+<p>
+  <img src='https://img.shields.io/badge/JavaScript-B026FF?style=for-the-badge&amp;logo=javascript&amp;logoColor=white' alt='JavaScript' />
+  <img src='https://img.shields.io/badge/Node.js-B026FF?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white' alt='Node.js' />
+  <img src='https://img.shields.io/badge/Baileys-B026FF?style=for-the-badge' alt='Baileys' />
+  <img src='https://img.shields.io/badge/Java-B026FF?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white' alt='Java' />
+  <img src='https://img.shields.io/badge/HTML5-B026FF?style=for-the-badge&amp;logo=html5&amp;logoColor=white' alt='HTML5' />
+  <img src='https://img.shields.io/badge/CSS3-B026FF?style=for-the-badge&amp;logo=css3&amp;logoColor=white' alt='CSS3' />
+  <img src='https://img.shields.io/badge/PHP-B026FF?style=for-the-badge&amp;logo=php&amp;logoColor=white' alt='PHP' />
+</p>
 
-| | |
-|---|---|
-| **Languages** | JavaScript · Java · HTML · CSS |
-| **Runtime & libraries** | Node.js · Baileys (WhatsApp Web API) |
-| **Building** | Android (Java) · static sites · PHP on shared hosting |
+## Featured Projects
 
-## Projects
-
-- **WhatsApp bot** — Node.js bot running on WhatsApp with 600+ commands across sections: stickers, downloads, games, group management, protection and tools, with a tappable sections menu.
-- **Weather Fact** — checks whether a WhatsApp number is registered, with a small Android app alongside it. [Site](https://weather-fact.sillydev.app) · [APK](https://weather-fact.sillydev.app/apps/weather-fact-2.0.3.apk)
-- **Mared** — a dark-styled page for the bot's Mared feature, with the game in the browser. [Open](https://arcane.sillydev.app/mared/)
-- **Termux codes** — a page of ready Termux commands, built for copying in one tap. [Open](https://arcane.sillydev.app/termux/)
-
----
+<table>
+<tr>
+<td width='50%' valign='top'>
+  <img src='./project-bot.svg' alt='Purple WhatsApp bot interface illustration' width='100%' />
+  <h3>WhatsApp bot</h3>
+  <p>Node.js bot with 600+ commands across games, downloads, group tools, and more.</p>
+  <p><sub>JavaScript · Node.js · Baileys</sub></p>
+  <p><sub>No public demo link</sub></p>
+</td>
+<td width='50%' valign='top'>
+  <img src='./project-weather.svg' alt='Purple Android weather app illustration' width='100%' />
+  <h3>Weather Fact</h3>
+  <p>Android companion for checking whether a WhatsApp number is registered.</p>
+  <p><sub>Android · Java · WhatsApp</sub></p>
+  <p><a href='https://weather-fact.sillydev.app'><img src='https://img.shields.io/badge/OPEN_SITE-9B51FF?style=for-the-badge' alt='Open Weather Fact site' /></a> <a href='https://weather-fact.sillydev.app/apps/weather-fact-2.0.3.apk'><img src='https://img.shields.io/badge/DOWNLOAD_APK-7E2BFF?style=for-the-badge' alt='Download Weather Fact APK' /></a></p>
+</td>
+</tr>
+<tr>
+<td width='50%' valign='top'>
+  <img src='./project-chat.svg' alt='Purple chat app illustration' width='100%' />
+  <h3>Chat app</h3>
+  <p>WhatsApp-style web app prototype with chats, groups, and statuses.</p>
+  <p><sub>Web · Chats · Groups</sub></p>
+  <p><sub>No public preview link</sub></p>
+</td>
+<td width='50%' valign='top'>
+  <img src='./project-mared.svg' alt='Purple browser game illustration' width='100%' />
+  <h3>Mared</h3>
+  <p>A browser-based guessing game built around the bot's Mared feature.</p>
+  <p><sub>Web · Game · JavaScript</sub></p>
+  <p><a href='https://arcane.sillydev.app/mared/'><img src='https://img.shields.io/badge/OPEN_SITE-9B51FF?style=for-the-badge' alt='Open Mared site' /></a></p>
+</td>
+</tr>
+<tr>
+<td width='50%' valign='top'>
+  <img src='./project-termux.svg' alt='Purple terminal illustration' width='100%' />
+  <h3>Termux codes</h3>
+  <p>Ready-to-copy Termux commands with a short explanation for each.</p>
+  <p><sub>Termux · Web · HTML/CSS</sub></p>
+  <p><a href='https://arcane.sillydev.app/termux/'><img src='https://img.shields.io/badge/OPEN_SITE-9B51FF?style=for-the-badge' alt='Open Termux codes site' /></a></p>
+</td>
+<td width='50%' valign='top'></td>
+</tr>
+</table>
 
 ## Contact
 
-Open an issue on any repository here, or find me on [GitHub](https://github.com/eyadw834-tech).
-
-<p align="right"><sub>EYAD WAEL</sub></p>
+<a href='https://github.com/eyadw834-tech'>Find me on GitHub</a>
