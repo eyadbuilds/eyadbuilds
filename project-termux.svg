@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='300' viewBox='0 0 900 300' role='img'>
+<defs>
+  <linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0B0712'/><stop offset='1' stop-color='#180C26'/></linearGradient>
+  <radialGradient id='glow'><stop offset='0' stop-color='#A020F0' stop-opacity='.25'/><stop offset='1' stop-color='#A020F0' stop-opacity='0'/></radialGradient>
+  <pattern id='grid' width='28' height='28' patternUnits='userSpaceOnUse'><path d='M28 0H0V28' fill='none' stroke='#6D28D9' stroke-opacity='.14' stroke-width='1'/></pattern>
+</defs>
+<rect width='900' height='300' rx='18' fill='url(#bg)'/><rect width='900' height='300' rx='18' fill='url(#grid)'/><ellipse cx='450' cy='150' rx='360' ry='165' fill='url(#glow)'/><rect x='8' y='8' width='884' height='284' rx='16' fill='none' stroke='#7828B8' stroke-opacity='.75' stroke-width='2'/>
+<rect x='164' y='54' width='572' height='192' rx='20' fill='#110C1C' stroke='#A855F7' stroke-width='4'/><rect x='164' y='54' width='572' height='36' rx='20' fill='#25143A'/><circle cx='194' cy='72' r='5' fill='#F472FF'/><circle cx='213' cy='72' r='5' fill='#A855F7'/><circle cx='232' cy='72' r='5' fill='#6D28D9'/><path d='m220 127 24 19-24 19M265 166h123' fill='none' stroke='#E879F9' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><rect x='420' y='120' width='232' height='12' rx='6' fill='#58277E'/><rect x='420' y='147' width='180' height='12' rx='6' fill='#43205F'/><rect x='420' y='174' width='210' height='12' rx='6' fill='#43205F'/><path d='M700 110l7 16 16 7-16 7-7 16-7-16-16-7 16-7z' fill='#E879F9'/>
+
+</svg>
