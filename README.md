@@ -73,4 +73,4 @@ I build WhatsApp bots, web tools, and Android apps. I work mostly with JavaScrip
 
 ## Contact
 
-<a href='https://github.com/eyadw834-tech'>Find me on GitHub</a>
+<a href='https://github.com/eyadbuilds'>Find me on GitHub</a>
